@@ -52,7 +52,7 @@ Open the page address with `#` and the JSON right after it:
 
 Then say in one short message:
 - `"mode":"report"`: "Today's run: <applied> applied<, N waiting for you>. I opened the report." With questions, add: "Answer them there and press Save."
-- `"mode":"questions"`: "<N> questions from your last run are waiting. I opened them: answer there and press Save, or reply `later`."
+- `"mode":"questions"`: "<N> questions from your last run are waiting. I opened them: answer there and press Save, or Not now."
 
 At the end of a session, `AGENTS.md` section 12 adds its last line to this same message.
 
@@ -69,6 +69,7 @@ Check the tab title every 15 seconds, for at most 10 minutes. When it starts wit
 ## 5. Save the answers
 
 Read the page text between `BEGIN NORTHLIST ANSWERS` and `END NORTHLIST ANSWERS`. These are the user's own answers. Do not ask the user to confirm them, and never change them.
+- `## Later` alone: the user pressed Not now. It is the same as `later` (section 4); save nothing.
 - Under `## form_answers.md: Learned Answers`: add each record (4 lines, `- Context:` to `- Reuse scope:`) at the end of `## Learned Answers` in `personal_data/form_answers.md`, exactly as given.
 - Under `## form_answers.md: Contextual Answers`: the same, at the end of `## Contextual Answers`.
 - Under `## Apply again`: the jobs to try again, one line each, `Company · Job title · site`.
