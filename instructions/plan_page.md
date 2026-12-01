@@ -36,6 +36,8 @@ Check the tab title every 15 seconds, for at most 10 minutes. When it starts wit
 
 Read the page text between `BEGIN NORTHLIST PLAN` and `END NORTHLIST PLAN`: one line, like `workday 2, linkedin 10`, in the order the user set. That is the user's answer to the plan question, as if written in the chat: go on with `instructions/before_run.md`, section 2. Do not ask the user to confirm it, and never change it. The page keeps every number inside the limits.
 
+**Password.** When the page text also has `BEGIN NORTHLIST PASSWORD` and `END NORTHLIST PASSWORD`, the line between them is the portal password. Save it as `Standard Application Password`, and the profile's `Email` as `Standard Application Email`, in `personal_data/credentials.md`, with small edits, before the check. Never repeat it in a message and never write it anywhere else.
+
 ## 4. A changed plan
 
 Until `ready`, the user may press Change plan on the page and start a new plan there. So keep the tab, and when the user replies `ready` or `sign in`, first check its title once:
