@@ -2,6 +2,17 @@
 
 The AI shows the versions you missed at `start`, then reads the new rules.
 
+## 2026.12.02
+
+New for you:
+- Every question is on a page. The plan page sets the order of your sites, lets you change the plan before the run starts, and asks the one password for company sites the first time you pick them.
+- After an update with new questions, the setup page opens with only those questions. The run page has a Not now button.
+- On the setup page you can fix your name, email and phone, and add company career pages.
+
+Before → Now:
+- Type the password, `later`, a new order or new answers in the chat → tap them on the page (typing in the chat still works).
+- A resume your AI could not read stopped setup in the chat → the setup page says why and takes another file.
+
 ## 2026.11.27
 
 New for you:
