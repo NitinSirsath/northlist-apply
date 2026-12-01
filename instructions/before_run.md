@@ -46,7 +46,7 @@ Then show the plan, the advice and the check together, in one message:
 
 **Company sites,** only when the plan has `workday`, `company_direct`, `discovery` or a job source:
 - say in one sentence that these jobs take longer (about 5 to 10 minutes each, the first one at a company the longest), and that the AI app may ask for browser permission once for each new company site, so the user should stay near the computer;
-- if `personal_data/credentials.md` still has a placeholder, ask for the password first, in the words of `instructions/setup.md`, section 4, and save the answer before the check.
+- if `personal_data/credentials.md` still has a placeholder (the plan page did not give it: `instructions/plan_page.md`, section 3), ask for the password first, in the words of `instructions/setup.md`, section 4, and save the answer before the check.
 
 **Model advice,** once per session, in one or two sentences: a medium model of the user's current AI app works best for every plan, because it makes fewer mistakes than a light one. When the app also has a thinking level (effort), add that low or medium is much faster than high. Never name a model or version, never claim to switch models, and never stop a run to ask for a switch.
 
@@ -60,7 +60,7 @@ Then show the plan, the advice and the check together, in one message:
 >
 > Reply `ready` when you are set.
 
-Wait for exactly `ready`. Before it, the user may reply `sign in` (section 3) and then `done`. Any other reply: answer it, then show the check again; if it changes the plan, do this section again with the new plan.
+Wait for exactly `ready` (with the plan page, `instructions/plan_page.md` section 4 first). Before it, the user may reply `sign in` (section 3) and then `done`. Any other reply: answer it, then show the check again; if it changes the plan, do this section again with the new plan.
 
 **Item 3** in other cases:
 - Nothing to name: "This run uses the AI app's own browser, so there is nothing for you to open."

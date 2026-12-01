@@ -6,7 +6,7 @@ Before starting, suggest in one sentence the strongest model of the user's curre
 
 ## 0. First: NorthList (only for a brand-new setup)
 
-When `personal_data/profile.md` does not exist yet and NorthList sync is off (`AGENTS.md` section 4: the tools are not there), say this once, before anything else, then wait:
+When `personal_data/profile.md` does not exist yet, NorthList sync is off (`AGENTS.md` section 4: the tools are not there) and the AI app has no browser of its own, say this once, before anything else, then wait (with its own browser, skip this offer and go to section 1: the setup page has a NorthList step):
 
 > **Before we set up: connect NorthList.**
 > See everything your AI applies to in one place: every job, where the application went, the answers it sent, and every reply from the company, sorted from your Gmail.
@@ -59,4 +59,4 @@ When the user skips an optional question, save `None` at once and never ask it a
 
 ## 6. Finish
 
-Run the setup check again (`instructions/before_run.md`, section 0). If something is still missing, ask only that, in the chat. When it passes, go on from there to today's plan in the same chat.
+Run the setup check again (`instructions/before_run.md`, section 0). If something is still missing, ask only that: a `profile.md` line on the setup page when the AI app has its own browser (`instructions/setup_page.md`, section 6), anything else in the chat. When it passes, go on from there to today's plan in the same chat.
