@@ -11,7 +11,7 @@
 - **Status:** Fully functional & verified.
 - **Workflow:** 
   - Filters applied for job role and freshness.
-  - Custom, tailored pitch notes crafted per job based on company mission and candidate profile.
+  - A short pitch note written per job from the candidate profile and details shown on that job's post.
   - Successfully submitted 3 applications with confirmation buffer captured.
   - Synced to NorthList tracker.
 - **Tested Employers:** Simbian AI, POOLit, WafyNet.

@@ -4,7 +4,7 @@ Your own AI app applies to jobs for you, one at a time.
 
 NorthList Apply is a set of written instructions, not a program. Open this folder in an AI app that can use a browser, such as Codex, Claude Code or Antigravity, and type `start`. It uses the app's own built-in browser when the app has one, and a browser extension otherwise. It finds jobs that fit on the sites you choose, fills in the forms from your profile, saved answers and resume, and keeps a daily record in this folder. Connect [NorthList](https://northlist.site/automation) if you like, and every application sits next to the mails that follow.
 
-In beta. Tried so far on LinkedIn Easy Apply, Naukri and Indeed. Like any AI, it can make mistakes, so watch its first runs.
+In beta. Tried most on LinkedIn Easy Apply, Naukri and Indeed, and with one to three applications each on six more kinds of site (see "Sites and limits"). Like any AI, it can make mistakes, so watch its first runs.
 
 ## What you need
 

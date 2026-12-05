@@ -46,7 +46,7 @@ Before the user replies exactly `ready`, never apply, and open nothing in the br
 
 ## 5. Limits, counts, duplicates and pacing
 
-**Daily maximums** per local date, all sessions together: linkedin 20, indeed 20, naukri 25, wellfound 10, instahyre 10, workday 5, company_direct and discovery together 10, all together 50. The plan's numbers and a lower limit in `profile.md` can only make these smaller.
+**Daily maximums** per local date, all sessions together: linkedin 20, indeed 20, naukri 25, wellfound 10, instahyre 10, workday 5, company_direct and discovery together 10, all together 50. The plan's numbers and a lower limit in `profile.md` (`Lower Daily Limit Per Site`, written as site and number, like `linkedin 15, naukri 10`) can only make these smaller.
 
 **What counts.** A confirmed application counts once toward its plan item (`Selected plan choice`), once toward the site where it was actually submitted (`Platform`), and once toward the total.
 

@@ -17,7 +17,7 @@ Send the code to NorthList with the app's command tool:
 The answer is JSON:
 - With `plaintextToken`: that is `<token>`. Its `serverAddress` is `<server>` from now on. Go on with step 1.
 - With `SETUP_CODE_REFUSED`: stop and say "This setup code is used or too old. In NorthList, open Automation › Setup, make a new one and paste the new prompt here." Never try the same code again.
-- With `RATE_LIMITED`, or no answer: wait one minute and try once more. If that fails too, say "NorthList did not answer. Make a new setup code in NorthList (Automation › Setup) later and paste it here." and stop.
+- With `TOO_MANY_REQUESTS` (or `RATE_LIMITED`), or no answer: wait one minute and try once more. If that fails too, say "NorthList did not answer. Make a new setup code in NorthList (Automation › Setup) later and paste it here." and stop.
 - Anything else (for example `TOKEN_LIMIT_REACHED`): say its `message` in one line and stop.
 
 `<mcp>` is `<server>` with `/mcp` at the end.

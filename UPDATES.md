@@ -2,6 +2,13 @@
 
 The AI shows the versions you missed at `start`, then reads the new rules.
 
+## 2026.12.05
+
+Before → Now:
+- A long form with more than 50 questions was refused by NorthList → its first 50 answers are sent, and the application shows up.
+- Today's run could show a skipped job without its reason → the reason is always there.
+- Connecting NorthList gave up when NorthList said "too many requests" → it waits a minute and tries once more.
+
 ## 2026.12.02
 
 New for you:
