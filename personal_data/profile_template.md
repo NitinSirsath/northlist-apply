@@ -74,7 +74,7 @@ Use one subsection per education record.
 - **Willing to Relocate:** [Yes / No / None]
 - **Companies to Skip:** [Company names, or None]
 - **Company Career Page URLs:** [URLs, or None]
-- **Lower Daily Limit Per Site (Optional):** [Lower than the framework maximum, or None]
+- **Lower Daily Limit Per Site (Optional):** [Site and number, like linkedin 15, naukri 10; each lower than that site's daily maximum; or None]
 - **Session time limit (hours):** 4
 
 ## NorthList (optional)
