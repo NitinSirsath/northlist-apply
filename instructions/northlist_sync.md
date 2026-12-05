@@ -37,7 +37,7 @@ Right after the entry is added (only after the site showed a confirmation), and 
 | `workMode` | `remote`, `hybrid` or `onsite`; leave it out for anything else. |
 | `confirmationText` | `Confirmation shown`. |
 | `resumeFilename` | `Resume filename`: the file name only. |
-| `submittedAnswers` | Every `Question: Answer` line under `Submitted answers`, as `{ "question": ..., "answer": ... }`, in order. |
+| `submittedAnswers` | Every `Question: Answer` line under `Submitted answers`, as `{ "question": ..., "answer": ... }`, in order. NorthList takes at most 50 answers, a question of at most 500 characters and an answer of at most 2,000: with more than 50, send the first 50; cut a longer question or answer to that length. The daily record keeps them all. |
 | `portalAccount` | Workday and company portals only: the account used for this application, as `instructions/company_accounts.md`, section 3, says. Leave it out when no portal account was used. |
 | `task` | The run this entry belongs to, the same on every entry of the session: `{ "startedAt": ..., "plan": [...] }`. `startedAt`: when this session started, the `Started` time of `## Sessions` on the date the session started (after midnight still the earlier date), as ISO 8601 with the local UTC offset, for example `2026-11-24T21:02:10+05:30`. `plan`: the rows of `## Application Plan` in order, each `{ "site": "<plan item>", "planned": <Requested> }`. For an entry of an earlier session (a replay, a missed send), use that session's `Started` time: the last one before the entry's time. |
 
