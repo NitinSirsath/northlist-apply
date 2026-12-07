@@ -51,8 +51,8 @@ Open the page address with `#` and the JSON right after it:
 `https://northlist.site/apply/run#{"mode":"report","date":"2026-11-23",...}`
 
 Then say in one short message:
-- `"mode":"report"`: "Today's run: <applied> applied<, N waiting for you>. I opened the report." With questions, add: "Answer them there and press Save."
-- `"mode":"questions"`: "<N> questions from your last run are waiting. I opened them: answer there and press Save, or Not now."
+- `"mode":"report"`: "Today's run: <applied> applied<, N waiting for you>. I opened the report." With questions, add: "Answer them there, press Save, then type `done` here."
+- `"mode":"questions"`: "<N> questions from your last run are waiting. I opened them: answer there and press Save, or Not now. Then type `done` here."
 
 At the end of a session, `AGENTS.md` section 12 adds its last line to this same message.
 
@@ -60,10 +60,9 @@ With no `waiting` item, you are done: do not wait.
 
 ## 4. Wait
 
-Check the tab title every 15 seconds, for at most 10 minutes. When it starts with `Done`, go to section 5.
-- The user replies `done`: check the title once. If it does not start with `Done`, say "The page is not saved yet. Press Save there, then reply `done`."
-- The user replies `later`, or anything else: stop waiting. The questions are asked again at the next `start`.
-- After 10 minutes, stop checking and say once: "When you have answered on the page, reply `done` here. Otherwise I'll ask again at your next `start`."
+Wait for the user's reply. While the user answers, do not check the tab: in many AI apps each check takes over the user's screen.
+- The user replies `done`: check the tab title once. When it starts with `Done`, go to section 5. When it does not, say "The page is not saved yet. Press Save there, then reply `done`."
+- The user replies `later`, or anything else: the questions are asked again at the next `start`.
 - If the page is closed, open the same address again (the page keeps the answers).
 
 ## 5. Save the answers
