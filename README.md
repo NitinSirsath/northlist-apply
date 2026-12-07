@@ -18,7 +18,7 @@ In beta. Tried most on LinkedIn Easy Apply, Naukri and Indeed, and with one to t
 2. Open the folder in your AI app.
 3. Type `start`.
 
-The first time, it opens the setup page in your AI app's browser: drop your resume there, check what your AI read from it, and answer the rest with a few taps, about 4 minutes. Its last step offers to connect NorthList; "Not now" skips it. What your resume already says, such as your notice period or salary, is filled in for you, and every way of working and suggested city is picked from the start, so you only take away what does not fit. One step asks the details company sites often require (date of birth, gender, nationality, postal code, marks, and two yes or no questions); skip any you like, and a form that needs a skipped one waits for you. ID numbers such as PAN, Aadhaar or passport are never saved. Rather answer in the chat? Say "just ask me here". Your profile, saved answers, portal login and resume stay in `personal_data/` on your computer, and Git ignores them, so they are never committed.
+The first time, it opens the setup page in your AI app's browser: drop your resume there, check what your AI read from it, and answer the rest with a few taps, about 4 minutes. Your AI leaves the page alone while you use it: when a page is finished, go back to the chat and type `done`. Its last step offers to connect NorthList; "Not now" skips it. What your resume already says, such as your notice period or salary, is filled in for you, and every way of working and suggested city is picked from the start, so you only take away what does not fit. One step asks the details company sites often require (date of birth, gender, nationality, postal code, marks, and two yes or no questions); skip any you like, and a form that needs a skipped one waits for you. ID numbers such as PAN, Aadhaar or passport are never saved. Rather answer in the chat? Say "just ask me here". Your profile, saved answers, portal login and resume stay in `personal_data/` on your computer, and Git ignores them, so they are never committed.
 
 **It keeps itself up to date.** At every `start` it checks this repository for a newer version. If there is one, it updates its own instruction files (with `git pull` in a cloned folder, by downloading them in a ZIP folder), shows you what is new, and goes on. It never changes your files in `personal_data/`, `applied/` or `tracking/`, and never updates in the middle of a run.
 
@@ -52,7 +52,7 @@ Most applications per day: LinkedIn 20, Indeed 20, Naukri 25, Wellfound 10, Inst
 
 ## What it always does
 
-- Applies to one job at a time, with at least 30 seconds between two applications on the same site.
+- Applies to one job at a time, one right after the other, with no waiting time in between.
 - Applies to jobs that match your titles, places and work modes, and skips the companies you list. It skips a job for experience only when it asks for more than 3 years above yours (with 1.5 years, it applies up to "4+ years"), and for skills only when the job is built around a main skill you don't have at all.
 - Never changes your profile on LinkedIn, Naukri or any other site. If a site wants its profile filled before you can apply, it tells you.
 - Fills in facts only from your profile, saved answers and resume, and never guesses a fact only you know. Judgment questions (a self-rating, willingness, a short why-us) it answers itself and saves in `personal_data/form_answers.md`, where you can change them.
@@ -100,7 +100,7 @@ Made while running and ignored by Git: your files in `personal_data/` (profile, 
 
 ## Troubleshooting
 
-**The setup page stays on "Your AI is reading it now".** Your AI could not find the file you dropped in Downloads, Desktop or Documents. Go back to the chat: it asks you to drag the resume in there. Nothing you answered on the page is lost, even if you close it.
+**The setup page does not go on after you drop your resume.** Go back to the chat and type `done`: your AI reads the resume only then. If it cannot find the file you dropped (it looks in Downloads, Desktop and Documents), it asks you to drag the resume into the chat. Nothing you answered on the page is lost, even if you close it.
 
 **"There is a new NorthList Apply version, but you changed some of its files."** You edited a rule file yourself, so the update did not overwrite it. Download the folder again from GitHub and copy your `personal_data/`, `applied/` and `tracking/` folders into it.
 
