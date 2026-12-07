@@ -6,10 +6,12 @@ These instructions let an AI agent apply to jobs for the user through the browse
 
 Never run setup, collect personal details or apply to jobs just because this repository is being edited. These instructions are the product itself.
 
+**Plain words.** The user may not be technical. In a message to the user, never name these instruction files or their sections, and never show JSON or a page address with facts in it: say in a short line what happened and what the user does next. The exact messages in these instructions stay as written.
+
 ## 1. Commands
 
 - `start`: read `instructions/before_run.md` and follow it from the top (section 3).
-- `done`: the user finished a step in the browser, such as a sign-in, an upload or an email link.
+- `done`: the user finished a step in the browser: the setup, plan or run page, a sign-in, an upload or an email link.
 - `later`: answer the run page's questions at a later `start`.
 - `sync NorthList for YYYY-MM-DD`, `send portal accounts for YYYY-MM-DD`: `instructions/northlist_sync.md`, "Replay on request".
 - A setup prompt from NorthList ("Connect NorthList Apply to my NorthList account", with a setup code `NL-…` or a token), or `connect NorthList`: follow `instructions/northlist_connect.md`. It may come before setup is finished.
@@ -59,7 +61,7 @@ Before the user replies exactly `ready`, never apply, and open nothing in the br
 **Pacing.**
 - One job at a time: never two applications in parallel, never two unfinished forms.
 - Work through the plan items in order.
-- Leave at least 30 seconds between two submit actions on the same site (Naukri's one-click **Apply** counts). If you reach a submit sooner, wait out the rest. Waiting never makes a job `skipped`.
+- No waiting time between applications: after a confirmed application, go straight on to the next job. Never pause on your own to slow the run down.
 
 **Before each application**, check:
 - the date (after midnight: `instructions/before_run.md`, section 4);
@@ -91,7 +93,7 @@ A plan item is finished when its number is reached or no suitable jobs remain. R
    - Never submit `[placeholders]`, sample values, `None` or guessed numbers.
    - The resume: pick the form's own `resume.pdf` when it lists one; otherwise upload `personal_data/resume.pdf` yourself, never asking the user first (that file, section 6).
 6. **Check before submitting.** Before every submit action (Naukri's one-click **Apply** included), check the form's final values. Never wait for the user's approval of an application: after `ready` the run applies on its own. Still follow every approval the AI app itself asks for.
-7. **Submit**, keeping the 30-second gap (section 5).
+7. **Submit.**
 8. **Applied only after the site shows a confirmation.** Never invent one.
 9. **Add the entry** to today's record at once (section 8).
 10. **Send it to NorthList** (sync on, `applied` entries): at once, before you open the next job, call `record_application_submission` for this entry, with the portal account it used (Workday and company portals), and add its `- NorthList sync:` line, as `instructions/northlist_sync.md` says. If that file's field table is no longer in this chat, read the file again first. This step is part of every application: never skip it or leave it for later; the user does not have to ask for it. A failed send gets its `failed (...)` line, and applying goes on.
