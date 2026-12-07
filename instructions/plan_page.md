@@ -21,15 +21,14 @@ Open the page address with `#` and the JSON right after it:
 
 `https://northlist.site/apply/plan#{"last":"linkedin 10, naukri 2","hours":4}`
 
-Then say in one short message, with the long-chat line of `instructions/before_run.md` section 1 above it when it applies: "I opened today's plan. Pick the sites there and press Start."
+Then say in one short message, with the long-chat line of `instructions/before_run.md` section 1 above it when it applies: "I opened today's plan. Pick the sites there, press Start, then type `done` here."
 
 ## 2. Wait
 
-Check the tab title every 15 seconds, for at most 10 minutes. When it starts with `Done`, go to section 3.
-- The user replies `same` or a plan: stop waiting. That reply is the answer (`instructions/before_run.md`, section 2).
-- The user replies `done`: check the title once. If it does not start with `Done`, say "The plan is not started yet. Press Start there, then reply `done`."
-- Anything else: answer it, and keep waiting.
-- After 10 minutes, stop checking and say once: "Today's plan is still open. Press Start there, then reply `done` here."
+Wait for the user's reply. While the user picks, do not check the tab: in many AI apps each check takes over the user's screen.
+- The user replies `done`: check the tab title once. When it starts with `Done`, go to section 3. When it does not, say "The plan is not started yet. Press Start there, then reply `done`."
+- The user replies `same` or a plan: that reply is the answer (`instructions/before_run.md`, section 2).
+- Anything else: answer it, and end with "Press Start on the plan page, then reply `done`."
 - If the page is closed, open the same address again (the page keeps the picks).
 
 ## 3. Read the plan
@@ -43,4 +42,4 @@ Read the page text between `BEGIN NORTHLIST PLAN` and `END NORTHLIST PLAN`: one 
 Until `ready`, the user may press Change plan on the page and start a new plan there. So keep the tab, and when the user replies `ready` or `sign in`, first check its title once:
 - It starts with `Done` with the plan you read: go on.
 - It starts with `Done` with another plan: read the page again (section 3) and show the check again with the new plan.
-- It does not start with `Done`: say "Press Start on the plan page when it is ready." and wait as in section 2.
+- It does not start with `Done`: say "Press Start on the plan page, then reply `done`." and wait as in section 2.

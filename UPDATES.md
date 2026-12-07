@@ -2,6 +2,15 @@
 
 The AI shows the versions you missed at `start`, then reads the new rules.
 
+## 2026.12.07
+
+Before → Now:
+- Your AI kept checking the setup, plan and run pages while you filled them in, and in some AI apps that froze your screen → it leaves the page alone. When a page is finished, go back to the chat and type `done`.
+- A resume in a folder inside Downloads, Desktop or Documents was not found → it is.
+- A resume made from a template could be turned away as a sample → setup goes on, and the page asks you for the dates it could not read.
+- `sign in` could open a job site over the plan page → each site opens in a tab of its own.
+- Your AI waited at least 30 seconds between two applications on the same site → it goes straight on to the next job.
+
 ## 2026.12.05
 
 Before → Now:
