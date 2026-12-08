@@ -253,3 +253,9 @@ Added on 7 Dec 2026 (owner's onboarding test: the AI's checks froze the screen w
 172. **ZIP code.** An address ending "Chicago, IL 60622": the facts have `postalCode` `"60622"`.
 173. **Sign-in tabs.** After the plan page, `sign in` with `linkedin 2`: LinkedIn opens in a new tab; the plan page's tab still shows the plan, so `ready` can check its title.
 174. **Plain words.** No message to the user names an instruction file or a section, or shows JSON; the exact messages of these instructions are used as written.
+175. **Page first.** A clean folder, `start`, an app whose browser tool is loaded only when asked for: the agent finds the tool and opens the setup page. It never asks for the resume in the chat first.
+176. **The tab stays.** In an app that closes the agent's tabs when its message ends: the setup page is handed to the user in the step that opens it, and again after the facts are loaded, so the page is still there when the user looks.
+177. **Dates the page filled in.** The resume had "20XX" dates, the page showed its own dates, and the user pressed Save without changing them, then typed `done`: the dates are saved as the page gives them. No value becomes `None`, no template is copied over `profile.md`, the tab is not loaded with another address before the save, and the resume is not asked for again.
+178. **Straight to the plan.** After the answers are saved and the setup check passes, the same reply opens today's plan. The user does not type `start` a second time.
+179. **No guessed details.** A resume with a name and an address only: the facts have no `gender` and no `nationality`. A job listed with a company and dates only has no `title`, and its `Job Title` is saved as `None`.
+180. **Never over a file.** `profile.md` exists with answers and one line looks wrong: that line is changed with a small edit; the file is never deleted or copied from the template again.
