@@ -2,6 +2,14 @@
 
 The AI shows the versions you missed at `start`, then reads the new rules.
 
+## 2026.12.08
+
+Before → Now:
+- In some AI apps the setup page closed by itself, or your AI asked for the resume in the chat → the page opens first and stays open.
+- Dates the setup page filled in for you could make your AI throw the answers away and ask for the resume again → what the page shows when you press Save is saved as it is.
+- After setup you had to type `start` again → your AI goes straight on to today's plan.
+- Your AI could guess your gender or nationality, or give an older job the title of your latest one → it writes only what the resume says.
+
 ## 2026.12.07
 
 Before → Now:
