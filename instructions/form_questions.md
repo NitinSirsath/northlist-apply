@@ -12,6 +12,8 @@ Number fields get digits only. A years field that takes whole numbers only gets 
 
 **LinkedIn link.** When `LinkedIn Profile URL` is `None` and a form asks for it: open `https://www.linkedin.com/in/me/` once in a work tab; when it shows the user's own profile, save its address (without the part from `?`) in `profile.md` and use it. Signed out: do not ask for a sign-in; leave an optional field empty, a required one makes the job `needs_user`.
 
+**Money and units.** `profile.md` keeps pay as a full number with its currency and period, for example `1100000`, `INR`, `annual`. Change it yourself into what the form asks: 1 lakh = 100000 and 1 crore = 10000000, so 1100000 is "11 LPA", "11 lakh" or `11` in a field in lakhs; a lakh list and a thousand list: 11 and 0; in thousands: 1100; per month: the yearly number divided by 12, rounded as the field allows. A current or expected CTC or salary question is answered from `profile.md` this way, never held and never asked. Only when that amount is `None` is it a fact only the user knows (section 3). The same goes for every value the files have, in any wording or unit: never ask the user for it.
+
 ## 2. Judgments: answer them yourself
 
 A question that asks for a judgment, not a fact only the user knows, gets a standard answer, and the run goes on:
