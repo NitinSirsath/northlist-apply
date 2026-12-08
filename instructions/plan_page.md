@@ -2,7 +2,7 @@
 
 Read this file only at `start`, for the plan question (`instructions/before_run.md`, section 1), when the AI app has its own browser. The plan page is a web page where the user picks today's sites, numbers and their order with buttons, and gives the one password for company sites when none is saved yet. You write one line of facts; the page does the rest. When the page cannot open, ask the plan question in the chat instead (`instructions/before_run.md`, section 1).
 
-Page address: `https://northlist.site/apply/plan`. Open it in the AI app's own browser (`AGENTS.md` section 9), in a new tab.
+Page address: `https://northlist.site/apply/plan`. Open it in the AI app's own browser (`AGENTS.md` section 9), in a new tab, and keep that tab open for the user (section 9, "Pages for the user").
 
 ## 1. Write the facts
 
