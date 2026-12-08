@@ -1,8 +1,9 @@
-version: 2026.12.08
+version: 2026.12.09
 files:
 AGENTS.md
 CLAUDE.md
 README.md
+docs/guide.md
 docs/platform_test_results.md
 docs/walkthroughs.md
 instructions/advanced_strategies/company_direct_apply.md
