@@ -42,7 +42,9 @@ The answer to the plan question is `same` (keep that plan) or plan items with nu
 
 Never plan more than the daily maximums (`AGENTS.md` section 5) or a lower limit in `profile.md`.
 
-Then show the plan, the advice and the check together, in one message:
+**With the plan page** (`instructions/plan_page.md`): no check message and no `ready`. The page showed the check above its Start button, and Start with the user's `done` counts as `ready` everywhere in these rules. Save the password the page gave (plan page, section 3). Then, in the same reply, list the sites item 3 below would name (`<sites>`, the email included). None: start at once (section 4). Otherwise open them as in section 3 and check each tab once: all signed in, start at once. Some signed out: say "**▶ Your turn:** Sign in in the <site> tab (or tabs), now open. Then type `done` here." After `done`, start; a site still signed out asks for its sign-in when it is reached (`AGENTS.md` section 10). Put the model advice below in one sentence at the top of the first message of the run, after a line with the plan: "Starting now: workday 2, linkedin 10."
+
+**In the chat,** show the plan, the advice and the check together, in one message:
 
 **Company sites,** only when the plan has `workday`, `company_direct`, `discovery` or a job source:
 - say in one sentence that these jobs take longer (about 5 to 10 minutes each, the first one at a company the longest), and that the AI app may ask for browser permission once for each new company site, so the user should stay near the computer;
@@ -54,7 +56,7 @@ Then show the plan, the advice and the check together, in one message:
 
 > **Before the run starts.** A run can take up to your session limit (default 4 hours).
 > 1. Keep the laptop on charging. It helps the run stay active.
-> 2. Turn off sleep for this run (how: README, "Before a run").
+> 2. Turn off sleep for this run (how: `docs/guide.md`, "Before a run").
 > 3. You are signed in to <sites> in the AI app's own browser. It does not share sign-ins with your usual browser. Not signed in there yet? Reply `sign in` and I will open each site for you.
 > 4. Stay for the first job or two. When your AI app asks to allow something, choose always allow, so the run does not wait for you later. If a site needs your sign-in during the run, I ask in that browser, wait up to 5 minutes, then go on with the other jobs.
 >
