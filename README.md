@@ -102,6 +102,8 @@ Made while running and ignored by Git: your files in `personal_data/` (profile, 
 
 **The setup page does not go on after you drop your resume.** Go back to the chat and type `done`: your AI reads the resume only then. If it cannot find the file you dropped (it looks in Downloads, Desktop and Documents), it asks you to drag the resume into the chat. Nothing you answered on the page is lost, even if you close it.
 
+**A page closes by itself.** Tell your AI "the page is gone": it opens the page again and keeps it open.
+
 **"There is a new NorthList Apply version, but you changed some of its files."** You edited a rule file yourself, so the update did not overwrite it. Download the folder again from GitHub and copy your `personal_data/`, `applied/` and `tracking/` folders into it.
 
 **Many browser permission prompts.** Many AI apps ask once per new website, and Workday, company career pages, web search and the job sources open a new company site for almost every job. Choose always allow (or allow for the session) when your app offers it, and stay near. The run asks your app for permission instead of asking you to do a step yourself, so each Allow keeps it hands-free. For hands-off runs, use the quick-apply sites.

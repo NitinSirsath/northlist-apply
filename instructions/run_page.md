@@ -2,7 +2,7 @@
 
 Read this file only when `AGENTS.md` sends you here: at the end of a session (section 12), or at `start` when held jobs still wait for an answer (`instructions/before_run.md`, section 0). The run page is a web page that shows today's run and asks the user the open questions with buttons. You write one line of facts; the page does the rest. Without the AI app's own browser, or when the page cannot open, use section 6 instead.
 
-Page address: `https://northlist.site/apply/run`. Open it in the AI app's own browser (`AGENTS.md` section 9), in a new tab.
+Page address: `https://northlist.site/apply/run`. Open it in the AI app's own browser (`AGENTS.md` section 9), in a new tab, and keep that tab open for the user (section 9, "Pages for the user").
 
 ## 1. Write the facts
 
