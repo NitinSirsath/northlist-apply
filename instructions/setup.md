@@ -22,14 +22,14 @@ Right after the answer, create the missing files (section 1), so the offer is ne
 
 ## 1. Missing files
 
-Create each missing file from its template. Never replace a file that already has answers.
+Create each missing file from its template, once. Never replace a file that already has answers. Never copy a template over a file that exists and never delete one, also when an answer in it looks wrong: change that line with a small edit.
 - `personal_data/profile.md` from `personal_data/profile_template.md`
 - `personal_data/form_answers.md` from `personal_data/form_answers_template.md`
 - `personal_data/credentials.md` from `personal_data/credentials_template.md`
 
 ## 2. The setup page (the usual way)
 
-When the AI app has its own browser (`AGENTS.md` section 9) and the user has not asked to answer in the chat, read `instructions/setup_page.md` and follow it. It gets the resume, fills in what the resume says, and the user answers the rest on the page. Then go to section 5.
+Look for the app's browser tool first (`AGENTS.md` section 9, "Pages for the user"): the chat of section 3 is only for an app that has none. Never ask for the resume in the chat first: the page takes it. When the AI app has its own browser and the user has not asked to answer in the chat, read `instructions/setup_page.md`, the whole file, and follow it. It gets the resume, fills in what the resume says, and the user answers the rest on the page. Then go to section 5.
 
 ## 3. In the chat instead
 
