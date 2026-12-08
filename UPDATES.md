@@ -2,6 +2,17 @@
 
 The AI shows the versions you missed at `start`, then reads the new rules.
 
+## 2026.12.09
+
+Before → Now:
+- The README was long and hard to start from → it has two ways to start: copy one prompt, or open the folder and type `start`. The rest is in `docs/guide.md`.
+- You had to drop your resume and type `done`, then type `done` after setup, after the plan and `ready` before the check → your AI finds your resume in Downloads, Desktop or Documents, setup goes straight on to today's plan in the same tab, and you type `done` once. The run starts at once unless a site needs your sign-in.
+- "Type done" was a small grey line → the pages show a **Your turn** bar, and a large "type done" box when only the chat is left. Your AI's messages start with the same **▶ Your turn** line.
+- The plan page opened in a second tab → every NorthList page opens as the only tab.
+- The password box was hard to see → it is a real box, with its rules under it.
+- A run could stop to ask for a CTC you already gave (11 LPA) and wait for minutes → it turns your saved pay into the unit the form asks for, and never stops to ask a form question.
+- When a site needed your sign-in, its tab could be behind others → your AI brings that tab to the front first.
+
 ## 2026.12.08
 
 Before → Now:
